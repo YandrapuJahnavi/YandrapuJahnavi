@@ -12,25 +12,35 @@ I'm an Information Technology graduate passionate about building practical softw
 
 ### 🛠️ Technical Skills
 
-**Programming Languages**
+### 💻 Programming Languages
 
-Python | Java | JavaScript | SQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js" height="50" alt="Python Java JavaScript" />
+</p>
 
-**Backend Development**
+### 🌐 Frontend Development
 
-Django | Django REST Framework | REST APIs
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" height="50" alt="HTML CSS" />
+</p>
 
-**Frontend Development**
+### ⚙️ Backend Development
 
-HTML5 | CSS3 | JavaScript
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django" height="50" alt="Django" />
+</p>
 
-**Databases**
+### 🗄️ Databases
 
-MySQL | SQLite
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" height="50" alt="MySQL SQLite" />
+</p>
 
-**Tools & Platforms**
+### 🛠️ Tools & Platforms
 
-Git | GitHub | VS Code | Postman | Vercel | Render
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render" height="50" alt="Git GitHub VS Code Postman Vercel Render" />
+</p>
 
 ### 🚀 Featured Projects
 
